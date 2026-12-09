@@ -42,6 +42,7 @@ h1 {
     padding: 1rem 1rem;
     width: 100%;
     border: none;
+    outline: none;
 }
 #copy-btn {
     font-size: 1.5rem;
